@@ -2,7 +2,7 @@
 
 English | [中文](#中文说明)
 
-Codex skill for rebuilding vector SVG flowcharts and technical diagrams as editable Microsoft Visio `.vsdx` files.
+Agent skill for rebuilding vector SVG flowcharts and technical diagrams as editable Microsoft Visio `.vsdx` files.
 
 The goal is not to paste an SVG or screenshot into Visio. The goal is to recreate the diagram with native Visio shapes, editable text, glue points, and connectors.
 
@@ -25,7 +25,7 @@ The goal is not to paste an SVG or screenshot into Visio. The goal is to recreat
 
 ## Install
 
-Copy this folder into a Codex/agent skills directory, for example:
+Copy this folder into a compatible agent skills directory, such as Codex, Claude Code, or another agent runtime that supports `SKILL.md`-style skills. A common cross-runtime location is:
 
 ```powershell
 Copy-Item -Recurse .\svg-flowchart-visio-rebuilder C:\Users\<you>\.agents\skills\
@@ -63,28 +63,9 @@ After generation, inspect the `.vsdx` package and preview:
 
 See `references/README.md` for verification snippets.
 
-## Publish To GitHub
-
-Option A: create an empty GitHub repository first, then push this folder:
-
-```powershell
-git init
-git add .
-git commit -m "Initial svg flowchart Visio rebuilder skill"
-git branch -M main
-git remote add origin https://github.com/<your-name>/svg-flowchart-visio-rebuilder.git
-git push -u origin main
-```
-
-Option B: if GitHub CLI is installed and authenticated:
-
-```powershell
-gh repo create svg-flowchart-visio-rebuilder --public --source . --remote origin --push
-```
-
 ## 中文说明
 
-用于 Codex 的 skill：把矢量 SVG 流程图、接口图、技术架构图重建为可编辑的 Microsoft Visio `.vsdx` 文件。
+这是一个通用 agent skill：把矢量 SVG 流程图、接口图、技术架构图重建为可编辑的 Microsoft Visio `.vsdx` 文件。
 
 这个 skill 的目标不是把 SVG 或截图整张贴进 Visio，而是用 Visio 原生形状、可编辑文字、连接点和连接线重新绘制图。
 
@@ -107,7 +88,7 @@ gh repo create svg-flowchart-visio-rebuilder --public --source . --remote origin
 
 ## 安装
 
-把这个目录复制到 Codex/agent 的 skills 目录，例如：
+把这个目录复制到兼容的 agent skills 目录即可，例如 Codex、Claude Code 或其他支持 `SKILL.md` 风格 skill 的运行环境。常见的跨运行时目录是：
 
 ```powershell
 Copy-Item -Recurse .\svg-flowchart-visio-rebuilder C:\Users\<you>\.agents\skills\
@@ -144,22 +125,3 @@ powershell -ExecutionPolicy Bypass -File .\scripts\svg_flowchart_to_visio.ps1 `
 - 连接线应可编辑，能识别端点的路线应胶合到形状。
 
 验证命令示例见 `references/README.md`。
-
-## 发布到 GitHub
-
-方式 A：你先在 GitHub 创建一个空仓库，然后在当前目录执行：
-
-```powershell
-git init
-git add .
-git commit -m "Initial svg flowchart Visio rebuilder skill"
-git branch -M main
-git remote add origin https://github.com/<your-name>/svg-flowchart-visio-rebuilder.git
-git push -u origin main
-```
-
-方式 B：如果本机已经安装并登录 GitHub CLI：
-
-```powershell
-gh repo create svg-flowchart-visio-rebuilder --public --source . --remote origin --push
-```
