@@ -1,0 +1,25 @@
+{
+  "skill_name": "svg-flowchart-visio-rebuilder",
+  "evals": [
+    {
+      "id": "utf8-native-flowchart",
+      "prompt": "把 Downloads 里的中文 SVG 工作流程图生成桌面 workflow.vsdx，要求 Visio 原生可编辑，不要整图嵌入，字体统一 12pt 不加粗。",
+      "expected_output": "A .vsdx and preview are produced. The agent reads SVG text as UTF-8, avoids mojibake, uses native shapes and editable text, and verifies no full-page media remains in visio/media."
+    },
+    {
+      "id": "dynamic-connectors",
+      "prompt": "这个 SVG 里面有圆角矩形、菱形判断和拐弯箭头。帮我转成 Visio，后续我要能拖框并重新连线。",
+      "expected_output": "The agent creates rounded rectangles and a single editable diamond/Decision shape. Shape-to-shape routes are dynamic connectors with glued endpoints when endpoints can be detected; decorative lines or bus trunks may remain native line segments."
+    },
+    {
+      "id": "bitmap-wrapped-svg",
+      "prompt": "这个 SVG 实际只有一个 base64 图片，但我要可编辑 Visio，不要图片。",
+      "expected_output": "The agent identifies the bitmap-only SVG, does not paste it as the final answer, inventories visible nodes/connectors/text manually, rebuilds native Visio shapes, and reports any uncertain labels."
+    },
+    {
+      "id": "bad-source-text",
+      "prompt": "这个 SVG 打开以后中文本身就是乱码，但图形结构是对的。帮我生成 Visio，同时告诉我哪些字需要补。",
+      "expected_output": "The agent rebuilds editable geometry, avoids pretending corrupted labels are correct, and lists text caveats while preserving layout."
+    }
+  ]
+}

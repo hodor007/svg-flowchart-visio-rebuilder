@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1180" viewBox="0 0 1200 1180">
+<defs>
+  <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 12 6 L 0 12 z" fill="#000000"/>
+  </marker>
+</defs>
+<rect width="1200" height="1180" fill="#ffffff"/>
+<text x="600.0" y="35" text-anchor="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="22" font-weight="700" fill="#000000">场景部署与规划分系统工作流程图</text>
+
+<g id="start">
+<ellipse cx="295.0" cy="95.0" rx="80.0" ry="25.0" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="95.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="18" font-weight="700" fill="#000000">开始</text>
+</g>
+<g id="n1">
+<rect x="145" y="150" width="300" height="58" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="179.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="17" font-weight="400" fill="#000000">新建/加载仿真场景</text>
+</g>
+<g id="n2">
+<rect x="100" y="245" width="390" height="86" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="276.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="700" fill="#000000">场景任务配置子系统</text>
+<text x="295.0" y="300.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="700" fill="#000000">配置任务参数、场景模板、仿真区域、频段制式</text>
+</g>
+<g id="n3">
+<rect x="125" y="370" width="340" height="72" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="394.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">选择/导入飞机航迹</text>
+<text x="295.0" y="418.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">人工输入、文件导入、地图选择</text>
+</g>
+<g id="n4">
+<rect x="100" y="480" width="390" height="86" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="511.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="700" fill="#000000">空间实体对象部署子系统</text>
+<text x="295.0" y="535.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="700" fill="#000000">部署卫星/星座、机载终端、固定终端、信关站</text>
+</g>
+<g id="n5">
+<rect x="120" y="605" width="350" height="72" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="629.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">配置天线与波束参数</text>
+<text x="295.0" y="653.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">绑定天线方向图、波束、安装位置</text>
+</g>
+<g id="n6">
+<rect x="145" y="720" width="300" height="64" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="740.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="17" font-weight="400" fill="#000000">场景数据完整性</text>
+<text x="295.0" y="764.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="17" font-weight="400" fill="#000000">与一致性校验</text>
+</g>
+<g id="decision">
+<polygon points="295.0,810.0 390.0,860 295.0,910.0 200.0,860" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="860" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="17" font-weight="700" fill="#000000">校验是否通过？</text>
+</g>
+<g id="back">
+<rect x="120" y="940" width="350" height="70" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="295.0" y="963.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">返回修改场景参数/</text>
+<text x="295.0" y="987.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">实体参数/航迹参数</text>
+</g>
+<g id="n7">
+<rect x="700" y="245" width="390" height="90" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="895.0" y="278.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="700" fill="#000000">仿真任务调度与时间控制子系统</text>
+<text x="895.0" y="302.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="700" fill="#000000">生成任务实例，建立统一仿真时间轴</text>
+</g>
+<g id="n8">
+<rect x="720" y="390" width="350" height="74" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="895.0" y="415.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">下发任务调度与推演控制指令</text>
+<text x="895.0" y="439.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">启动/暂停/继续/停止/单步/回放</text>
+</g>
+<g id="n9">
+<rect x="735" y="520" width="320" height="68" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="895.0" y="542.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="17" font-weight="400" fill="#000000">输出标准化场景</text>
+<text x="895.0" y="566.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="17" font-weight="400" fill="#000000">部署与规划数据</text>
+</g>
+<g id="n10">
+<rect x="700" y="640" width="390" height="92" rx="8" ry="8" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="895.0" y="674.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">同步至通信链路分析、通信指标评估、</text>
+<text x="895.0" y="698.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="16" font-weight="400" fill="#000000">应用展示、阻塞区分析</text>
+</g>
+<g id="end">
+<ellipse cx="895.0" cy="820.0" rx="80.0" ry="25.0" fill="#ffffff" stroke="#000000" stroke-width="2"/>
+<text x="895.0" y="820.0" text-anchor="middle" dominant-baseline="middle" font-family="Microsoft YaHei, SimHei, Arial" font-size="18" font-weight="700" fill="#000000">结束</text>
+</g>
+<line x1="295.0" y1="120" x2="295.0" y2="150" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295.0" y1="208" x2="295.0" y2="245" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295.0" y1="331" x2="295.0" y2="370" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295.0" y1="442" x2="295.0" y2="480" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295.0" y1="566" x2="295.0" y2="605" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295.0" y1="677" x2="295.0" y2="720" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295.0" y1="784" x2="295.0" y2="810.0" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<path d="M 390.0 860 L 600 860 L 600 210 L 895.0 210 L 895.0 245" fill="none" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="575" y="850" font-family="Microsoft YaHei, SimHei, Arial" font-size="15" fill="#000000">是</text>
+<line x1="895.0" y1="335" x2="895.0" y2="390" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="895.0" y1="464" x2="895.0" y2="520" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="895.0" y1="588" x2="895.0" y2="640" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="895.0" y1="732" x2="895.0" y2="795" stroke="#000000" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="295.0" y1="910.0" x2="295.0" y2="940" stroke="#000000" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<text x="303.0" y="917.0" font-family="Microsoft YaHei, SimHei, Arial" font-size="15" fill="#000000">否</text>
+<path d="M 120 975.0 L 45 975.0 L 45 288.0 L 100 288.0" fill="none" stroke="#000000" stroke-width="2" stroke-dasharray="8 6" marker-end="url(#arrow)"/>
+<text x="55" y="610" font-family="Microsoft YaHei, SimHei, Arial" font-size="15" fill="#000000">修改后重新配置</text>
+</svg>

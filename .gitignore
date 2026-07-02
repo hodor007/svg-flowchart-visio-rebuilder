@@ -1,0 +1,11 @@
+*.vsdx
+*.vsd
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.tmp
+*.bak
+*.backup-*.vsdx
+__pycache__/
+*.pyc
